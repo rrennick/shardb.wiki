@@ -8,14 +8,14 @@ Initially, you will create those empty databases, then use the included migratio
 
 This guide describes the process of implementing using 16 databases. 
 
-Setting up the databases
-Command line
-Installing the plugin
-Table migration
+- [Setting up the databases](https://github.com/rrennick/shardb/wiki/Setting-Up-The-Databases)
+- Command line
+- Installing the plugin
+- Table migration
 
-Using 256 or 4096 databases
-Using a home database
-Backup script
-Troubleshooting
-Credits
+- Using 256 or 4096 databases
+- Using a home database
+- Backup script
+- Troubleshooting
+- Credits
 
