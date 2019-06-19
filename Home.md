@@ -1,3 +1,5 @@
+# SharDB Installation
+
 The following instructions are for setting up SharDB. 
 
 You can download a zip of the plugin either from this repository or at [WordPress.org](http://wordpress.org/extend/plugins/shardb/). SharDB allows those running a WordPress network (multisite) to spread the data across 16, 256 or 4096 databases plus a database for global tables. 
