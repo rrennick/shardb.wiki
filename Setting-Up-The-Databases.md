@@ -1,19 +1,14 @@
-The following instructions are for setting up SharDB. 
+Before we run the migration script or the plugin code, we need to create all the databases to house the data.
 
-You can download a zip of the plugin either from this repository or at [WordPress.org](http://wordpress.org/extend/plugins/shardb/). SharDB allows those running a WordPress network (multisite) to spread the data across 16, 256 or 4096 databases plus a database for global tables. 
+### Web Host Control Panel
 
-Initially, you will create those empty databases, then use the included migration script to copy all the tables from your original single database into new ones. The plugin includes a new database class that uses those databases.
+Log into your web host control panel, and look for a database related icon. In cPanel, this has a MySQL logo and is called `MySQL Databases`.
 
-This guide describes the process of implementing using 16 databases. 
+1. Create 16 databases  (See example screenshot below), named `0`-`9`, `a`-`f` and `global`. You are free to call the databases anything you like, the screenshot is just an example for ease of use. The global table must be named `global`. 
 
-Setting up the databases
-Command line
-Installing the plugin
-Table migration
+* * If you are using cPanel each database is prefixed with your web host user account name.
+* * For other server configurations, ensure the database names all have the same prefix.
+* * In either case, it is important that the `a`-`f` and `global` be lowercase letters. *MySQL database names are case sensitive.*
 
-Using 256 or 4096 databases
-Using a home database
-Backup script
-Troubleshooting
-Credits
+2. Add the same database user to all databases we just created, with ALL privileges. (In cPanel, this is in the same menu screen.)
 
