@@ -5,7 +5,7 @@ If you want to backup your databases using cron, there is a bash script `shardb-
 
 ```
 $ for D in 0 1 2 3 4 5 6 7 8 9 a b c d e f global; do \
-echo $D >> db-list.txt \
+echo your_prefix_$D >> db-list.txt \
 done
 ```
 
@@ -16,9 +16,9 @@ done
 
 5. schedule your backup job in cron with the command 
 
-`$HOME/backups/shardb-back your_db_user your_db_password`
+`$HOME/backups/shardb-back.sh your_db_user your_db_password`
 
-Each set of backups will be stored in a date based directory under the backups directory (ex. `/home/webaccount/backups/2019-01-31`). The script automatically purges off the backups from 7 days prior. As long as the script is scheduled daily, all aged backups will be removed.
+Each set of backups will be stored in a date based directory under the backups directory (ex. `/home/webaccount/backups/2019-01-31`). The script automatically purges the backups from 7 days prior. As long as the script is scheduled daily, all aged backups will be removed.
 
 
 ### shardb-back.sh
